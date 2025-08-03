@@ -69,12 +69,6 @@ Shielding | shield | All Weapons | Provides armor and damage reduction | • Inc
 </ul>
 </li>
 </ul>
-<h2>Base Stat Bonuses</h2>
-<p>All rare infusions include base stat bonuses from their parent categories:</p>
-<ul>
-<li><strong>Apparel</strong>: MarketValue +500, MaxHitPoints +10% (multiplier)</li>
-<li><strong>Weapons</strong>: MarketValue +10% (multiplier) + 100 offset</li>
-</ul>
 </body></html><!--EndFragment-->
 </body>
 </html>
