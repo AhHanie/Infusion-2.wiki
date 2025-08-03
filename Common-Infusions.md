@@ -40,10 +40,5 @@ Silent | silnt | Ranged Weapons | Improves hunting stealth | • HuntingStealth:
 </ul>
 </li>
 </ul>
-<h2>Common Inherited Bonuses</h2>
-<ul>
-<li><strong>Apparel</strong>: All apparel infusions add +50 flat MarketValue</li>
-<li><strong>Weapons</strong>: All weapon infusions add +3% MarketValue multiplier</li>
-</ul></body></html><!--EndFragment-->
 </body>
 </html>
