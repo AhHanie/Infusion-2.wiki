@@ -19,7 +19,7 @@ Keen | keen | Melee Weapons | Improves dodge chance | • MeleeDodgeChance: +1<b
 Accurate | accu | Ranged Weapons | Improves accuracy at all ranges | • AccuracyTouch: +0.05<br>• AccuracyShort: +0.05<br>• AccuracyMedium: +0.05<br>• AccuracyLong: +0.05<br>• MarketValue: +3% (multiplier) | Universal accuracy boost
 Fine (Ranged) | fine | Ranged Weapons | Faster firing rate | • RangedWeapon_Cooldown: -8% (multiplier)<br>• MarketValue: +3% (multiplier) |  
 Heavier (Ranged) | hevy | Ranged Weapons | More damage but heavier | • RangedWeapon_DamageMultiplier: +0.06<br>• Mass: +10% (multiplier)<br>• MarketValue: +3% (multiplier) | Trade-off: damage vs weight
-Silent | silnt | Ranged Weapons | Improves hunting stealth | • HuntingStealth: +0.2<br>• MarketValue: +3% (multiplier) | Better for hunting
+Silent | silnt | Ranged Weapons | Improves hunting stealth | • HuntingStealth: +0.2<br>• MarketValue: +3% (multiplier) |
 
 
 <h2>Equipment Type Categories</h2>
