@@ -1,7 +1,7 @@
 <html>
 <body>
-<!--StartFragment--><h1 class="text-2xl font-bold mt-1 text-text-100">Common Infusions Reference</h1>
-<pre class="font-ui border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
+<!--StartFragment--><html><head></head><body><h1>Common Infusions Reference</h1>
+
 Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses | Notes
 -- | -- | -- | -- | -- | --
 Absorbing | absrb | Armor (non-utility apparel) | Increases blunt damage resistance | • ArmorRating_Blunt: +0.05<br>• MarketValue: +50 | Must cover body parts
@@ -21,28 +21,29 @@ Fine (Ranged) | - | Ranged Weapons | Faster firing rate | • RangedWeapon_Coold
 Heavier (Ranged) | hevy | Ranged Weapons | More damage but heavier | • RangedWeapon_DamageMultiplier: +0.06<br>• Mass: +10% (multiplier)<br>• MarketValue: +3% (multiplier) | Trade-off: damage vs weight
 Silent | silnt | Ranged Weapons | Improves hunting stealth | • HuntingStealth: +0.2<br>• MarketValue: +3% (multiplier) | Better for hunting
 
-</pre>
-<h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5">Equipment Type Categories</h2>
-<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
-<li class="whitespace-normal break-words"><strong>All Apparel</strong>: Any wearable item (clothes, armor, accessories)</li>
-<li class="whitespace-normal break-words"><strong>Armor</strong>: Apparel that covers body parts (excludes utility items like belts)</li>
-<li class="whitespace-normal break-words"><strong>Shield Belts</strong>: Specifically energy shield belt equipment</li>
-<li class="whitespace-normal break-words"><strong>Melee Weapons</strong>: Close combat weapons</li>
-<li class="whitespace-normal break-words"><strong>Ranged Weapons</strong>: Projectile weapons</li>
+
+<h2>Equipment Type Categories</h2>
+<ul>
+<li><strong>All Apparel</strong>: Any wearable item (clothes, armor, accessories)</li>
+<li><strong>Armor</strong>: Apparel that covers body parts (excludes utility items like belts)</li>
+<li><strong>Shield Belts</strong>: Specifically energy shield belt equipment</li>
+<li><strong>Melee Weapons</strong>: Close combat weapons</li>
+<li><strong>Ranged Weapons</strong>: Projectile weapons</li>
 </ul>
-<h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5">Stat Bonus Types</h2>
-<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
-<li class="whitespace-normal break-words"><strong>Offset</strong>: Flat numerical bonus added to the stat</li>
-<li class="whitespace-normal break-words"><strong>Multiplier</strong>: Percentage increase/decrease to the stat
-<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
-<li class="whitespace-normal break-words">Positive multipliers increase the stat</li>
-<li class="whitespace-normal break-words">Negative multipliers decrease the stat (faster/better for things like cooldowns)</li>
+<h2>Stat Bonus Types</h2>
+<ul>
+<li><strong>Offset</strong>: Flat numerical bonus added to the stat</li>
+<li><strong>Multiplier</strong>: Percentage increase/decrease to the stat
+<ul>
+<li>Positive multipliers increase the stat</li>
+<li>Negative multipliers decrease the stat (faster/better for things like cooldowns)</li>
 </ul>
 </li>
 </ul>
-<h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5">Common Inherited Bonuses</h2>
-<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
-<li class="whitespace-normal break-words"><strong>Apparel</strong>: All apparel infusions add +50 flat MarketValue</li>
-<li class="whitespace-normal break-words"><strong>Weapons</strong>: All weapon infusions add +3% MarketValue multiplier</li></ul><!--EndFragment-->
+<h2>Common Inherited Bonuses</h2>
+<ul>
+<li><strong>Apparel</strong>: All apparel infusions add +50 flat MarketValue</li>
+<li><strong>Weapons</strong>: All weapon infusions add +3% MarketValue multiplier</li>
+</ul></body></html><!--EndFragment-->
 </body>
 </html>
