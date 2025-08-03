@@ -288,5 +288,13 @@
             </ul>
         </li>
     </ul>
+
+    <h2>Notable Differences from Common Infusions</h2>
+    <ul>
+        <li><strong>Higher Values</strong>: Uncommon infusions generally provide 2-4x the bonus of common infusions</li>
+        <li><strong>Special Effects</strong>: Many uncommon infusions have on-hit effects that trigger during combat</li>
+        <li><strong>Higher Market Value</strong>: Base market value bonus is +150 for apparel/equipment and +8% for weapons</li>
+        <li><strong>More Specialized</strong>: Some infusions only work on specific weapon types (piercer, blunt)</li>
+    </ul>
 </body>
 </html>
