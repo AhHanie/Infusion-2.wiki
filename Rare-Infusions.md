@@ -16,10 +16,10 @@ Dispersing | disps | Armor (non-utility apparel) | Enhanced durability and blunt
 Aegis | aegis | Armor (non-utility apparel) | Moderate shield energy enhancement | • MaxHitPoints: +10% (multiplier)<br>• EnergyShieldRechargeRate: +0.003<br>• EnergyShieldEnergyMax: +2<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
 Interfering | interfere | All Apparel | Reduces psychic sensitivity | • PsychicSensitivity: -0.3<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
 Overloaded | ovlod | Shield Belts only | High capacity shield with reduced durability | • EnergyShieldRechargeRate: +10% (multiplier)<br>• EnergyShieldEnergyMax: +50% (multiplier)<br>• MaxHitPoints: -20% (multiplier)
+🔥 Savant | svnt | All Weapons (Bullet projectiles) | Enhances research capabilities with impact bonuses | • ResearchSpeed: +6<br>• MarketValue: +10% (multiplier) + 100<br>Special: Impact: 7.5% chance to add 15 research points to current project
 Soothing | sooth | All Equipment | Moderate mental break resistance | • MentalBreakThreshold: -0.03<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
+🔥 Surge | srg | All Weapons (Bullet projectiles) | Deals additional damage against mechanoids | • MarketValue: +10% (multiplier) + 100<br>Special: Impact: 15% additional damage against mechanoids
 Synchronous | sync | All Apparel | Improves mental stability and psychic sensitivity | • MentalBreakThreshold: -0.06<br>• PsychicSensitivity: +0.08<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
-Volition | voli | All Apparel | Enhances mental resilience and pain tolerance | • MentalBreakThreshold: -0.06<br>• PainShockThreshold: +0.15<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
-Weightless | wght | All Apparel | Dramatically reduces weight and equip time | • EquipDelay: -50% (multiplier)<br>• Mass: -70% (multiplier)<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
 🔥 Transfusion | trans | Melee Weapons (Piercer only) | Drains enemy blood to restore wielder's | • MarketValue: +10% (multiplier) + 100<br>Special: Hit: Drains target blood and restores wielder's for 10% of damage
 🔥 Burning | burn | Melee Weapons | Chance to deal additional flame damage | • MarketValue: +10% (multiplier) + 100<br>Special: Attack: 30% chance to deal flame damage for 40% of damage
 🔥 Charged | chrg | Melee Weapons | Chance to cause EMP explosions | • MarketValue: +10% (multiplier) + 100<br>Special: Attack: 25% chance to cause EMP explosion for 80% of damage
@@ -34,8 +34,11 @@ Nature | nature | Ranged Weapons | Enhances hunting and animal taming | • Hunt
 Optimized | opti | Ranged Weapons | Improved damage and accuracy at all ranges | • RangedWeapon_DamageMultiplier: +0.1<br>• AccuracyTouch: +0.08<br>• AccuracyShort: +0.08<br>• AccuracyMedium: +0.08<br>• AccuracyLong: +0.08<br>• MarketValue: +10% (multiplier) + 100
 🔥 Piercing | pierce | Ranged Weapons (Bullet projectiles) | Enhanced damage with armor-piercing shots | • RangedWeapon_DamageMultiplier: +0.15<br>• MarketValue: +10% (multiplier) + 100<br>Special: Hit: 10% chance for sharp damage (50% of damage) with 75% armor penetration
 🔥 Thermal | therm | Ranged Weapons (Bullet projectiles) | Chance for fire explosions | • MarketValue: +10% (multiplier) + 100<br>Special: Hit: 10% chance to explode in fire for 50% of damage
+🔥 Venomspite | vnom | All Weapons (Bullet projectiles) | Deals additional damage against insects | • MarketValue: +10% (multiplier) + 100<br>Special: Impact: 15% additional damage against insects
 Shielding | shield | All Weapons | Provides moderate armor and damage reduction | • IncomingDamageFactor: -0.12<br>• ArmorRating_Sharp: +0.1<br>• ArmorRating_Blunt: +0.1<br>• MarketValue: +10% (multiplier) + 100
 🔥 Venomous | venom | All Weapons (Bullet projectiles) | Toxin resistance with poisoning attacks | • ToxicResistance: +0.2<br>• MarketValue: +10% (multiplier) + 100<br>Special: Impact: Increases toxic buildup by 7.5% of damage
+Volition | voli | All Apparel | Enhances mental resilience and pain tolerance | • MentalBreakThreshold: -0.06<br>• PainShockThreshold: +0.15<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
+Weightless | wght | All Apparel | Dramatically reduces weight and equip time | • EquipDelay: -50% (multiplier)<br>• Mass: -70% (multiplier)<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
 🔥 Quick Fire | qckfr | All Weapons (Bullet projectiles) | Faster aiming with chance for rapid follow-ups | • AimingDelayFactor: -0.05<br>• MarketValue: +10% (multiplier) + 100<br>Special: Impact: 10% chance to instantly attack again
 🔥 Mending | mend | All Weapons (Bullet projectiles) | Heals allies but costs weapon durability | • MaxHitPoints: +5% (multiplier)<br>• MarketValue: +10% (multiplier) + 100<br>Special: Impact: Heals colonists for 10 HP, damages weapon by 10% durability per heal
 
@@ -43,6 +46,7 @@ Shielding | shield | All Weapons | Provides moderate armor and damage reduction 
 
 Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
 -- | -- | -- | -- | --
+🔥 Crownslayer | crwn | All Weapons (Bullet projectiles) | Deals additional damage against the Empire | • MarketValue: +10% (multiplier) + 100<br>Special: Impact: 15% additional damage against the Empire
 Serene | seren | All Apparel | Enhances meditation and psychic recovery | • MeditationFocusGain: +0.075<br>• PsychicEntropyRecoveryRate: +0.1<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
 🔥 Crippling | crippl | All Weapons (Bullet projectiles) | Applies psychic debuffs to targets | • MarketValue: +10% (multiplier) + 100<br>Special: Hit: 10% chance for slowed movement, 5% chance for blindness
 🔥 Encouraging | encrg | All Weapons | Grants psychic focus to wielder on attacks | • MarketValue: +10% (multiplier) + 100<br>Special: Attack: 15% chance for psychic focus on wielder
@@ -53,12 +57,22 @@ Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
 -- | -- | -- | -- | --
 🔥 Mortis | mort | All Weapons (Bullet projectiles) | Spawns allied ghouls and enhances entity research | • ActivitySuppressionRate: +0.01<br>• EntityStudyRate: +0.02<br>• MarketValue: +10% (multiplier) + 100<br>Special: Impact: 3% chance to spawn a ghoul ally for 10 seconds
 Tenebrous | tenebr | All Apparel | Enhances entity research and suppression | • ActivitySuppressionRate: +0.05<br>• EntityStudyRate: +0.75<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
+🔥 Umbra | umbr | All Weapons (Bullet projectiles) | Adds advanced anomaly research points on impact | • MarketValue: +10% (multiplier) + 100<br>Special: Impact: 2.5% chance to add 1 advanced research point to current Anomaly project
+🔥 Warpbreaker | wrpbrk | All Weapons (Bullet projectiles) | Deals additional damage against anomaly entities | • MarketValue: +10% (multiplier) + 100<br>Special: Impact: 15% additional damage against anomaly entities
+
+## Biotech DLC
+
+Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
+-- | -- | -- | -- | --
+🔥 Toxigen | tox | Ranged Weapons (Bullet projectiles) | Spawns toxic gas clouds on impact | • MarketValue: +10% (multiplier) + 100<br>Special: Impact: 10% chance to spawn tox gas (150 amount)
 
 ## Odyssey DLC
 
 Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
 -- | -- | -- | -- | --
 Aqueous | aqua | All Apparel | Enhances fishing capabilities | • FishingSpeed: +0.04<br>• FishingYield: +0.02<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
+🔥 Barrage | barg | Ranged Weapons (Bullet projectiles) | Increases burst fire output by 50% | • RangedWeapon_DamageMultiplier: +0.05<br>• MarketValue: +10% (multiplier) + 100<br>Special: Weapon fires 50% more projectiles per burst
+Stratos | strat | All Apparel | Enhanced movement and vacuum protection | • MoveSpeed: +0.75<br>• VacuumResistance: +0.06<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
 
 ## Equipment Type Categories
 - **All Apparel**: Any wearable item (clothes, armor, accessories)
@@ -78,8 +92,3 @@ Infusions marked with 🔥 have special on-hit or on-attack effects in addition 
 - **Multiplier**: Percentage increase/decrease to the stat
   - Positive multipliers increase the stat
   - Negative multipliers decrease the stat (faster/better for things like cooldowns)
-
-## Notes
-- **Concussive** infusion exists in the base game files but is disabled and not available in-game
-- Rare infusions provide moderate bonuses compared to their Legendary counterparts
-- Base market value bonuses: +500 for apparel, +10% + 100 for weapons
