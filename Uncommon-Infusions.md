@@ -17,9 +17,12 @@ Padded | pad | Armor (non-utility apparel) | Provides blunt protection | • Arm
 Plated | plat | Armor (non-utility apparel) | Provides sharp protection | • ArmorRating_Sharp: +0.1<br>• MarketValue: +150
 Quickening | quick | All Apparel | Slightly increases movement speed | • MoveSpeed: +0.05<br>• MarketValue: +150
 Refreshing | refr | All Apparel | Improves rest effectiveness | • RestRateMultiplier: +0.1<br>• MarketValue: +150
+🔥 Savant | svnt | All Weapons (Bullet projectiles) | Enhances research capabilities with combat experience | • ResearchSpeed: +4<br>• MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to add 10 research points to the current project
 Soothing | sooth | All Equipment | Basic mood stability enhancement | • MarketValue: +150
+🔥 Surge | srg | All Weapons (Bullet projectiles) | Specialized anti-mechanoid weaponry | • MarketValue: +8% (multiplier)<br>Special: Deal 10% additional damage against mechanoids
 Tough | - | All Apparel | Increases durability | • MaxHitPoints: +20% (multiplier)<br>• MarketValue: +150
 Tuning | tune | All Apparel | Slightly increases psychic sensitivity | • PsychicSensitivity: +0.05<br>• MarketValue: +150
+🔥 Venomspite | vnom | All Weapons (Bullet projectiles) | Specialized anti-insect weaponry | • MarketValue: +8% (multiplier)<br>Special: Deal 10% additional damage against insects
 🔥 Fiery | fire | Melee Weapons | Chance to deal burn damage | • MarketValue: +8% (multiplier)<br>Special: Hit: 30% chance to deal burn damage for 20% of damage
 Flawless | flawless | Melee Weapons | Faster attack speed | • MeleeWeapon_CooldownMultiplier: -0.12<br>• MarketValue: +8% (multiplier)
 Nimble | nimb | Melee Weapons | Improved dodging ability | • MeleeDodgeChance: +2<br>• MarketValue: +8% (multiplier)
@@ -39,19 +42,29 @@ Featherweight | fthr | All Equipment | Significantly reduces weight | • Mass: 
 
 Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
 -- | -- | -- | -- | --
+🔥 Crownslayer | crwn | All Weapons (Bullet projectiles) | Specialized anti-Empire weaponry | • MarketValue: +8% (multiplier)<br>Special: Deal 10% additional damage against the Empire
 Meditating | medi | All Apparel | Enhances meditation focus gain | • MeditationFocusGain: +0.05<br>• MarketValue: +150
+
+## Biotech DLC
+
+Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
+-- | -- | -- | -- | --
+🔥 Toxigen | tox | Ranged Weapons (Bullet projectiles) | Toxic gas deployment capability | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to spawn tox gas
 
 ## Anomaly DLC
 
 Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
 -- | -- | -- | -- | --
 Tenebrous | tenebr | All Apparel | Minor entity research and suppression enhancement | • ActivitySuppressionRate: +0.025<br>• EntityStudyRate: +0.05<br>• MarketValue: +150
+🔥 Umbra | umbr | All Weapons (Bullet projectiles) | Enhances anomaly research through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to add 2 basic research points to the current Anomaly project
+🔥 Warpbreaker | wrpbrk | All Weapons (Bullet projectiles) | Specialized anti-entity weaponry | • MarketValue: +8% (multiplier)<br>Special: Deal 10% additional damage against anomaly entities
 
 ## Odyssey DLC
 
 Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
 -- | -- | -- | -- | --
 Aqueous | aqua | All Apparel | Minor fishing capability enhancement | • FishingSpeed: +0.02<br>• FishingYield: +0.01<br>• MarketValue: +150
+Stratos | strat | All Apparel | Enhanced movement and vacuum protection | • MoveSpeed: +0.5<br>• VacuumResistance: +0.04<br>• MarketValue: +150
 
 ## Equipment Type Categories
 - **All Apparel**: Any wearable item (clothes, armor, accessories)
