@@ -20,22 +20,22 @@
 | **Fine (Ranged)** | fine | Ranged Weapons | Faster firing rate | • RangedWeapon_Cooldown: -8% (multiplier)<br>• MarketValue: +3% (multiplier) |
 | **Heavier (Ranged)** | hevy | Ranged Weapons | More damage but heavier | • RangedWeapon_DamageMultiplier: +0.06<br>• Mass: +10% (multiplier)<br>• MarketValue: +3% (multiplier) |
 | **Silent** | silnt | Ranged Weapons | Improves hunting stealth | • HuntingStealth: +0.2<br>• MarketValue: +3% (multiplier) |
-| **Savant** | svnt | Melee & Ranged Weapons | 2.5% chance to add 5 research points on hit | • ResearchSpeed: +2 |
-| **Venomspite** | vnom | Melee & Ranged Weapons | Deal 5% additional damage against insects | None |
-| **Surge** | srg | Melee & Ranged Weapons | Deal 5% additional damage against mechanoids | None |
+| 🔥 **Savant** | svnt | Melee & Ranged Weapons | 2.5% chance to add 5 research points on hit | • ResearchSpeed: +2 |
+| 🔥 **Venomspite** | vnom | Melee & Ranged Weapons | Deal 5% additional damage against insects | None |
+| 🔥 **Surge** | srg | Melee & Ranged Weapons | Deal 5% additional damage against mechanoids | None |
 
 ## Royalty DLC Infusions
 
 | Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses |
 |---------------|-------------|----------------|----------------|---------------|
-| **Crownslayer** | crwn | Melee & Ranged Weapons | Deal 5% additional damage against the Empire | None |
+| 🔥 **Crownslayer** | crwn | Melee & Ranged Weapons | Deal 5% additional damage against the Empire | None |
 
 ## Anomaly DLC Infusions
 
 | Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses |
 |---------------|-------------|----------------|----------------|---------------|
-| **Umbra** | umbr | Melee & Ranged Weapons | 2.5% chance to add 1 basic anomaly research points on hit | None |
-| **Warpbreaker** | wrpbrk | Melee & Ranged Weapons | Deal 5% additional damage against anomaly entities | None |
+| 🔥 **Umbra** | umbr | Melee & Ranged Weapons | 2.5% chance to add 1 basic anomaly research points on hit | None |
+| 🔥 **Warpbreaker** | wrpbrk | Melee & Ranged Weapons | Deal 5% additional damage against anomaly entities | None |
 
 ## Odyssey DLC Infusions
 
@@ -50,6 +50,9 @@
 - **Melee Weapons**: Close combat weapons
 - **Ranged Weapons**: Projectile weapons
 - **Melee & Ranged Weapons**: Both melee and ranged weapons
+
+## Special Effects
+Infusions marked with 🔥 have special on-hit or on-attack effects in addition to their stat bonuses. These effects trigger when the weapon/item is used in combat.
 
 ## Stat Bonus Types
 - **Offset**: Flat numerical bonus added to the stat
