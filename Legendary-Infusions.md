@@ -25,8 +25,11 @@ Boosted | boost | Ranged Weapons | Significantly increased damage and fire rate 
 Homing | hom | Ranged Weapons | Perfect accuracy with damage boost | • RangedWeapon_DamageMultiplier: +0.1<br>• AccuracyTouch: +0.16<br>• AccuracyShort: +0.16<br>• AccuracyMedium: +0.16<br>• AccuracyLong: +0.16<br>• MarketValue: +20% (multiplier) + 300
 🔥 Lightning | litn | Ranged Weapons (Bullet projectiles) | Chance to call lightning strikes with movement boost | • MoveSpeed: +0.1<br>• MarketValue: +20% (multiplier) + 300<br>Special: Impact: 2.5% chance for lightning to strike target
 Responsive | resp | Ranged Weapons | Extremely fast aiming and firing | • AimingDelayFactor: -0.3<br>• RangedWeapon_Cooldown: -30% (multiplier)<br>• MarketValue: +20% (multiplier) + 300
+🔥 Savant | svnt | All Weapons (Bullet projectiles) | Enhanced research capabilities with chance to generate research points | • ResearchSpeed: +8<br>• MarketValue: +20% (multiplier) + 300<br>Special: Impact: 10% chance to add 20 research points to current project
 🔥 Smart | smrt | Ranged Weapons (Bullet projectiles) | Intelligent targeting with guaranteed hit chance | • AimingDelayFactor: +0.1<br>• MarketValue: +20% (multiplier) + 300<br>Special: Attack: 75% chance for guaranteed hit, 25% normal accuracy
 🔥 Suppressive | sprs | Ranged Weapons (Bullet projectiles) | Fast firing with reduced damage but stunning | • AimingDelayFactor: -0.2<br>• RangedWeapon_DamageMultiplier: -0.3<br>• MarketValue: +20% (multiplier) + 300<br>Special: Hit: 10% chance to stun target for 10% of damage
+🔥 Surge | srg | All Weapons (Bullet projectiles) | Anti-mechanoid weapon with increased damage against robots | • MarketValue: +20% (multiplier) + 300<br>Special: Hit: 20% additional damage against mechanoids
+🔥 Venomspite | vnom | All Weapons (Bullet projectiles) | Anti-insect weapon with increased damage against bugs | • MarketValue: +20% (multiplier) + 300<br>Special: Hit: 20% additional damage against insects
 🔥 Volatile | vola | Ranged Weapons (Bullet projectiles) | Increased damage with multiple explosion types | • RangedWeapon_DamageMultiplier: +0.15<br>• MarketValue: +20% (multiplier) + 300<br>Special: Impact: 20% chance to explode for 50% damage + 10% chance flame explosion for 50% damage (both 1.4-cell radius)
 🔥 Apefist | monke | All Weapons (Bullet projectiles) | Reduced damage with chance to turn enemies into monkeys | • RangedWeapon_DamageMultiplier: -0.05<br>• MeleeWeapon_DamageMultiplier: -0.05<br>• MarketValue: +20% (multiplier) + 300<br>Special: Impact: 2% chance to convert target into a monkey
 🔥 Gilding | gild | All Weapons (Bullet projectiles) | Reduced damage with chance to turn enemies into gold | • RangedWeapon_DamageMultiplier: -0.05<br>• MeleeWeapon_DamageMultiplier: -0.05<br>• MarketValue: +20% (multiplier) + 300<br>Special: Impact: 1% chance to convert target into a golden sculpture
@@ -40,9 +43,16 @@ Guardian | guard | All Weapons | Provides substantial armor and damage reduction
 Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
 -- | -- | -- | -- | --
 🔥 Amplifying | ampl | All Apparel | Enhances psychic abilities and meditation | • MeditationFocusGain: +0.1<br>• PsychicEntropyMax: +10<br>• PsychicEntropyRecoveryRate: +0.15<br>• MarketValue: +1200<br>• MaxHitPoints: +20% (multiplier)
+🔥 Crownslayer | crwn | All Weapons (Bullet projectiles) | Anti-Empire weapon with increased damage against imperial forces | • MarketValue: +20% (multiplier) + 300<br>Special: Hit: 20% additional damage against the Empire
 🔥 Invisibility | invis | Ranged Weapons | Grants psychic invisibility on attacks | • MarketValue: +20% (multiplier) + 300<br>Special: Attack: 25% chance for psychic invisibility on wielder
 🔥 Chaotic | chaos | All Weapons (Bullet projectiles) | Applies random psychic debuffs to targets | • MarketValue: +20% (multiplier) + 300<br>Special: Hit: 15% chance slowed movement, 5% chance blindness, 5% chance vertigo
 🔥 Stimulating | stim | Ranged Weapons | Grants psychic focus to wielder on attacks | • MarketValue: +20% (multiplier) + 300<br>Special: Attack: 30% chance for psychic focus on wielder
+
+## Biotech DLC
+
+Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
+-- | -- | -- | -- | --
+🔥 Toxigen | tox | Ranged Weapons (Bullet projectiles) | Creates toxic gas clouds on impact | • MarketValue: +20% (multiplier) + 300<br>Special: Impact: 15% chance to spawn tox gas
 
 ## Anomaly DLC
 
@@ -50,12 +60,16 @@ Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
 -- | -- | -- | -- | --
 🔥 Mortis | mort | All Weapons (Bullet projectiles) | Spawns allied ghouls and enhances entity research | • ActivitySuppressionRate: +0.02<br>• EntityStudyRate: +0.04<br>• MarketValue: +20% (multiplier) + 300<br>Special: Impact: 5% chance to spawn a ghoul ally for 20 seconds
 Tenebrous | tenebr | All Apparel | Significantly enhances entity research and suppression | • ActivitySuppressionRate: +0.075<br>• EntityStudyRate: +0.1<br>• MarketValue: +1200<br>• MaxHitPoints: +20% (multiplier)
+🔥 Umbra | umbr | All Weapons (Bullet projectiles) | Enhances Anomaly research with chance to generate advanced research points | • MarketValue: +20% (multiplier) + 300<br>Special: Impact: 5% chance to add 2 advanced research points to current Anomaly project
+🔥 Warpbreaker | wrpbrk | All Weapons (Bullet projectiles) | Anti-entity weapon with increased damage against anomaly entities | • MarketValue: +20% (multiplier) + 300<br>Special: Hit: 20% additional damage against anomaly entities
 
 ## Odyssey DLC
 
 Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
 -- | -- | -- | -- | --
 Aqueous | aqua | All Apparel | Enhances fishing capabilities | • FishingSpeed: +0.08<br>• FishingYield: +0.04<br>• MarketValue: +1200<br>• MaxHitPoints: +20% (multiplier)
+🔥 Barrage | barg | Ranged Weapons (Bullet projectiles) | Doubles weapon burst count with slight damage increase | • RangedWeapon_DamageMultiplier: +0.05<br>• MarketValue: +20% (multiplier) + 300<br>Special: Weapon fires 100% more projectiles per burst
+Stratos | strat | All Apparel | Enhanced movement and vacuum resistance for space operations | • MoveSpeed: +1<br>• VacuumResistance: +0.08<br>• MarketValue: +1200<br>• MaxHitPoints: +20% (multiplier)
 
 ## Equipment Type Categories
 - **All Apparel**: Any wearable item (clothes, armor, accessories)
