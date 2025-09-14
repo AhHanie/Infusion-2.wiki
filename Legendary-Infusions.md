@@ -5,7 +5,7 @@
 Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
 -- | -- | -- | -- | --
 Airtight | tight | All Apparel | Superior temperature protection and heat resistance | • ArmorRating_Heat: +0.4<br>• Insulation_Heat: +24<br>• Insulation_Cold: +24<br>• MarketValue: +1200<br>• MaxHitPoints: +20% (multiplier)
-Aegis | aegis | Armor (non-utility apparel) | Enhanced shield energy and recharge rate | • MaxHitPoints: +15% (multiplier)<br>• EnergyShieldRechargeRate: +0.004<br>• EnergyShieldEnergyMax: +2.5<br>• MarketValue: +1200<br>• MaxHitPoints: +20% (multiplier)
+🔥 Aegis | aegis | Armor (non-utility apparel) | Generates energy shield around wearer | • MaxHitPoints: +15% (multiplier)<br>• EnergyShieldRechargeRate: +0.004<br>• EnergyShieldEnergyMax: +2.5<br>• MarketValue: +1200<br>Special: Equip: Generates an energy shield around the target similar to a shieldbelt. Blocks the user from using ranged weapons.
 Augmenting | augm | All Apparel | Dramatically improves learning and work capabilities | • GlobalLearningFactor: +0.15<br>• WorkSpeedGlobal: +0.15<br>• MoveSpeed: +0.2<br>• MarketValue: +1200<br>• MaxHitPoints: +20% (multiplier)
 Protective | prot | Armor (non-utility apparel) | Exceptional armor protection and durability | • ArmorRating_Blunt: +0.3<br>• ArmorRating_Sharp: +0.3<br>• MaxHitPoints: +70% (multiplier)<br>• MarketValue: +1200
 Purifying | pure | All Apparel | Superior immunity and toxin resistance | • ImmunityGainSpeed: +0.1<br>• MentalBreakThreshold: -0.06<br>• ToxicResistance: +0.8<br>• MarketValue: +1200<br>• MaxHitPoints: +20% (multiplier)
@@ -15,11 +15,23 @@ Restless | rest | All Apparel | Accelerates all life functions and movement | �
 Soothing | sooth | All Equipment | Reduces mental break threshold for better mood stability | • MentalBreakThreshold: -0.06<br>• MarketValue: +1200<br>• MaxHitPoints: +20% (multiplier)
 Temptating | tempt | All Apparel | Greatly enhances beauty and social abilities | • PawnBeauty: +1<br>• NegotiationAbility: +0.3<br>• SocialImpact: +0.2<br>• MarketValue: +1200<br>• MaxHitPoints: +20% (multiplier)
 Accelerated | accel | Melee Weapons | Faster attacks with increased damage and dodging | • MeleeWeapon_CooldownMultiplier: -0.2<br>• MeleeWeapon_DamageMultiplier: +0.1<br>• MeleeDodgeChance: +5<br>• MarketValue: +20% (multiplier) + 300
+🔥 Ambassador | ambas | All Weapons (Bullet projectiles) | Social training through combat | • MarketValue: +20% (multiplier) + 300<br>Special: Impact: 10% chance to gain 20 exp in Social
+🔥 Artifex | artif | All Weapons (Bullet projectiles) | Artistic training through combat | • MarketValue: +20% (multiplier) + 300<br>Special: Impact: 10% chance to gain 20 exp in Artistic
 🔥 Blazing | blaz | Melee Weapons | Heat resistance with flame explosion attacks | • ArmorRating_Heat: +0.3<br>• MarketValue: +20% (multiplier) + 300<br>Special: Attack: 25% chance to cause flame explosion for 40% of damage
 🔥 Critical | crit | Melee Weapons | High damage with devastating explosion chance | • MeleeWeapon_DamageMultiplier: +0.2<br>• MarketValue: +20% (multiplier) + 300<br>Special: Attack: 10% chance to explode target for 100% of damage
+🔥 Delving | delv | All Weapons (Bullet projectiles) | Mining training through combat | • MarketValue: +20% (multiplier) + 300<br>Special: Impact: 10% chance to gain 20 exp in Mining
+🔥 Enlightening | enli | All Weapons (Bullet projectiles) | Intellectual training through combat | • MarketValue: +20% (multiplier) + 300<br>Special: Impact: 10% chance to gain 20 exp in Intellectual
+🔥 Forging | forg | All Weapons (Bullet projectiles) | Crafting training through combat | • MarketValue: +20% (multiplier) + 300<br>Special: Impact: 10% chance to gain 20 exp in Crafting
+🔥 Guiding | guid | All Weapons (Bullet projectiles) | Shooting training through combat | • MarketValue: +20% (multiplier) + 300<br>Special: Impact: 10% chance to gain 20 exp in Shooting
+🔥 Lifebinder | life | All Weapons (Bullet projectiles) | Medicine training through combat | • MarketValue: +20% (multiplier) + 300<br>Special: Impact: 10% chance to gain 20 exp in Medicine
 🔥 Overwhelming | over | Melee Weapons | High damage with stunning capability | • MeleeWeapon_DamageMultiplier: +0.2<br>• MarketValue: +20% (multiplier) + 300<br>Special: Attack: 30% chance to stun target for 25% of damage
+🔥 Rending | rend | All Weapons (Bullet projectiles) | Melee training through combat | • MarketValue: +20% (multiplier) + 300<br>Special: Impact: 10% chance to gain 20 exp in Melee
+🔥 Savoring | savor | All Weapons (Bullet projectiles) | Cooking training through combat | • MarketValue: +20% (multiplier) + 300<br>Special: Impact: 10% chance to gain 20 exp in Cooking
+🔥 Shaping | shap | All Weapons (Bullet projectiles) | Construction training through combat | • MarketValue: +20% (multiplier) + 300<br>Special: Impact: 10% chance to gain 20 exp in Construction
+🔥 Sprouting | sprt | All Weapons (Bullet projectiles) | Plants training through combat | • MarketValue: +20% (multiplier) + 300<br>Special: Impact: 10% chance to gain 20 exp in Plants
 🔥 Surging | surg | Melee Weapons | Faster attacks with massive EMP explosions | • MeleeWeapon_CooldownMultiplier: -0.2<br>• MarketValue: +20% (multiplier) + 300<br>Special: Attack: 80% chance to cause large EMP explosion for 300% damage in 4-cell radius
 🔥 Vampiric | vamp | Melee Weapons (Piercer only) | Life-draining attacks that heal the wielder | • MeleeWeapon_DamageMultiplier: +0.1<br>• MarketValue: +20% (multiplier) + 300<br>Special: Hit: Drains target blood (20% damage), restores wielder blood (10% damage), heals random injury (7.5% damage)
+🔥 Wildheart | wild | All Weapons (Bullet projectiles) | Animal training through combat | • MarketValue: +20% (multiplier) + 300<br>Special: Impact: 10% chance to gain 20 exp in Animals
 Boosted | boost | Ranged Weapons | Significantly increased damage and fire rate | • RangedWeapon_DamageMultiplier: +0.5<br>• RangedWeapon_Cooldown: +20% (multiplier)<br>• MarketValue: +20% (multiplier) + 300
 🔥 Disrupting | dsrpt | Ranged Weapons (Bullet projectiles) | Improved aiming with EMP explosions | • AimingDelayFactor: +0.2<br>• MarketValue: +20% (multiplier) + 300<br>Special: Impact: 25% chance to explode in EMP for 100% damage in 1.4-cell radius
 Homing | hom | Ranged Weapons | Perfect accuracy with damage boost | • RangedWeapon_DamageMultiplier: +0.1<br>• AccuracyTouch: +0.16<br>• AccuracyShort: +0.16<br>• AccuracyMedium: +0.16<br>• AccuracyLong: +0.16<br>• MarketValue: +20% (multiplier) + 300
