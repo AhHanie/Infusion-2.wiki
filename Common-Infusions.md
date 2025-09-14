@@ -23,6 +23,18 @@
 | 🔥 **Savant** | svnt | Melee & Ranged Weapons | 2.5% chance to add 5 research points on hit | • ResearchSpeed: +2 |
 | 🔥 **Venomspite** | vnom | Melee & Ranged Weapons | Deal 5% additional damage against insects | None |
 | 🔥 **Surge** | srg | Melee & Ranged Weapons | Deal 5% additional damage against mechanoids | None |
+| 🔥 **Lifebinder** | life | Melee & Ranged Weapons | 2.5% chance to gain 5 exp in Medicine on hit | None |
+| 🔥 **Guiding** | guid | Melee & Ranged Weapons | 2.5% chance to gain 5 exp in Shooting on hit | None |
+| 🔥 **Rending** | rend | Melee & Ranged Weapons | 2.5% chance to gain 5 exp in Melee on hit | None |
+| 🔥 **Shaping** | shap | Melee & Ranged Weapons | 2.5% chance to gain 5 exp in Construction on hit | None |
+| 🔥 **Delving** | delv | Melee & Ranged Weapons | 2.5% chance to gain 5 exp in Mining on hit | None |
+| 🔥 **Wildheart** | wild | Melee & Ranged Weapons | 2.5% chance to gain 5 exp in Animals on hit | None |
+| 🔥 **Forging** | forg | Melee & Ranged Weapons | 2.5% chance to gain 5 exp in Crafting on hit | None |
+| 🔥 **Artifex** | artif | Melee & Ranged Weapons | 2.5% chance to gain 5 exp in Artistic on hit | None |
+| 🔥 **Ambassador** | ambas | Melee & Ranged Weapons | 2.5% chance to gain 5 exp in Social on hit | None |
+| 🔥 **Savoring** | savor | Melee & Ranged Weapons | 2.5% chance to gain 5 exp in Cooking on hit | None |
+| 🔥 **Sprouting** | sprt | Melee & Ranged Weapons | 2.5% chance to gain 5 exp in Plants on hit | None |
+| 🔥 **Enlightening** | enli | Melee & Ranged Weapons | 2.5% chance to gain 5 exp in Intellectual on hit | None |
 
 ## Royalty DLC Infusions
 
