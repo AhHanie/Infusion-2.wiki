@@ -13,7 +13,7 @@ Circulating | circ | All Apparel | Provides moderate temperature protection | �
 Cleansing | - | All Apparel | Improves immunity and toxin resistance | • ImmunityGainSpeed: +0.05<br>• ToxicResistance: +0.5<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
 Deflecting | deflct | Armor (non-utility apparel) | Enhanced durability and sharp armor | • MaxHitPoints: +25% (multiplier)<br>• ArmorRating_Sharp: +0.2<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
 Dispersing | disps | Armor (non-utility apparel) | Enhanced durability and blunt armor | • MaxHitPoints: +25% (multiplier)<br>• ArmorRating_Blunt: +0.2<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
-Aegis | aegis | Armor (non-utility apparel) | Moderate shield energy enhancement | • MaxHitPoints: +10% (multiplier)<br>• EnergyShieldRechargeRate: +0.003<br>• EnergyShieldEnergyMax: +2<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
+🔥 Aegis | aegis | Armor (non-utility apparel) | Generates energy shield around wearer | • MaxHitPoints: +10% (multiplier)<br>• EnergyShieldRechargeRate: +0.003<br>• EnergyShieldEnergyMax: +2<br>• MarketValue: +500<br>Special: Equip: Generates an energy shield around the target similar to a shieldbelt. Blocks the user from using ranged weapons.
 Interfering | interfere | All Apparel | Reduces psychic sensitivity | • PsychicSensitivity: -0.3<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
 Overloaded | ovlod | Shield Belts only | High capacity shield with reduced durability | • EnergyShieldRechargeRate: +10% (multiplier)<br>• EnergyShieldEnergyMax: +50% (multiplier)<br>• MaxHitPoints: -20% (multiplier)
 🔥 Savant | svnt | All Weapons (Bullet projectiles) | Enhances research capabilities with impact bonuses | • ResearchSpeed: +6<br>• MarketValue: +10% (multiplier) + 100<br>Special: Impact: 7.5% chance to add 15 research points to current project
@@ -41,6 +41,18 @@ Volition | voli | All Apparel | Enhances mental resilience and pain tolerance | 
 Weightless | wght | All Apparel | Dramatically reduces weight and equip time | • EquipDelay: -50% (multiplier)<br>• Mass: -70% (multiplier)<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
 🔥 Quick Fire | qckfr | All Weapons (Bullet projectiles) | Faster aiming with chance for rapid follow-ups | • AimingDelayFactor: -0.05<br>• MarketValue: +10% (multiplier) + 100<br>Special: Impact: 10% chance to instantly attack again
 🔥 Mending | mend | All Weapons (Bullet projectiles) | Heals allies but costs weapon durability | • MaxHitPoints: +5% (multiplier)<br>• MarketValue: +10% (multiplier) + 100<br>Special: Impact: Heals colonists for 10 HP, damages weapon by 10% durability per heal
+🔥 Lifebinder | life | All Weapons (Bullet projectiles) | Medicine training through combat | • MarketValue: +10% (multiplier) + 100<br>Special: Impact: 7.5% chance to gain 15 exp in Medicine
+🔥 Guiding | guid | All Weapons (Bullet projectiles) | Shooting training through combat | • MarketValue: +10% (multiplier) + 100<br>Special: Impact: 7.5% chance to gain 15 exp in Shooting
+🔥 Rending | rend | All Weapons (Bullet projectiles) | Melee training through combat | • MarketValue: +10% (multiplier) + 100<br>Special: Impact: 7.5% chance to gain 15 exp in Melee
+🔥 Shaping | shap | All Weapons (Bullet projectiles) | Construction training through combat | • MarketValue: +10% (multiplier) + 100<br>Special: Impact: 7.5% chance to gain 15 exp in Construction
+🔥 Delving | delv | All Weapons (Bullet projectiles) | Mining training through combat | • MarketValue: +10% (multiplier) + 100<br>Special: Impact: 7.5% chance to gain 15 exp in Mining
+🔥 Wildheart | wild | All Weapons (Bullet projectiles) | Animal training through combat | • MarketValue: +10% (multiplier) + 100<br>Special: Impact: 7.5% chance to gain 15 exp in Animals
+🔥 Forging | forg | All Weapons (Bullet projectiles) | Crafting training through combat | • MarketValue: +10% (multiplier) + 100<br>Special: Impact: 7.5% chance to gain 15 exp in Crafting
+🔥 Artifex | artif | All Weapons (Bullet projectiles) | Artistic training through combat | • MarketValue: +10% (multiplier) + 100<br>Special: Impact: 7.5% chance to gain 15 exp in Artistic
+🔥 Ambassador | ambas | All Weapons (Bullet projectiles) | Social training through combat | • MarketValue: +10% (multiplier) + 100<br>Special: Impact: 7.5% chance to gain 15 exp in Social
+🔥 Savoring | savor | All Weapons (Bullet projectiles) | Cooking training through combat | • MarketValue: +10% (multiplier) + 100<br>Special: Impact: 7.5% chance to gain 15 exp in Cooking
+🔥 Sprouting | sprt | All Weapons (Bullet projectiles) | Plant training through combat | • MarketValue: +10% (multiplier) + 100<br>Special: Impact: 7.5% chance to gain 15 exp in Plants
+🔥 Enlightening | enli | All Weapons (Bullet projectiles) | Intellectual training through combat | • MarketValue: +10% (multiplier) + 100<br>Special: Impact: 7.5% chance to gain 15 exp in Intellectual
 
 ## Royalty DLC
 
