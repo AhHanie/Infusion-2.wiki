@@ -35,7 +35,19 @@ Stalking | - | Ranged Weapons | Improves hunting stealth | • HuntingStealth: +
 Tearing | tear | Ranged Weapons | Slightly increased damage | • RangedWeapon_DamageMultiplier: +0.1<br>• MarketValue: +8% (multiplier)
 Blocking | blok | All Weapons | Minor damage reduction | • IncomingDamageFactor: -0.08<br>• MarketValue: +8% (multiplier)
 🔥 Poisonous | poison | All Weapons | Toxin resistance with poisoning attacks | • ToxicResistance: +0.1<br>• MarketValue: +8% (multiplier)<br>Special: Hit: increases toxic buildup by 5% of damage
-🔥 Quick Fire | qckfr | All Weapons (Bullet projectiles) | Small chance for rapid follow-ups | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to instantly attack again
+🔥 Quick Fire | qckfr | All Weapons | Small chance for rapid follow-ups | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to instantly attack again
+🔥 Lifebinder | life | All Weapons | Medical training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Medicine
+🔥 Guiding | guid | All Weapons | Shooting training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Shooting
+🔥 Rending | rend | All Weapons | Melee training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Melee
+🔥 Shaping | shap | All Weapons | Construction training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Construction
+🔥 Delving | delv | All Weapons | Mining training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Mining
+🔥 Wildheart | wild | All Weapons | Animal training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Animals
+🔥 Forging | forg | All Weapons | Crafting training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Crafting
+🔥 Artifex | artif | All Weapons | Artistic training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Artistic
+🔥 Ambassador | ambas | All Weapons | Social training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Social
+🔥 Savoring | savor | All Weapons | Cooking training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Cooking
+🔥 Sprouting | sprt | All Weapons | Plants training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Plants
+🔥 Enlightening | enli | All Weapons | Intellectual training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Intellectual
 Featherweight | fthr | All Equipment | Significantly reduces weight | • Mass: -50% (multiplier)<br>• MarketValue: +150
 
 ## Royalty DLC
