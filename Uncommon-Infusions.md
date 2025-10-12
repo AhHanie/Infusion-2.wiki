@@ -17,7 +17,7 @@ Padded | pad | Armor (non-utility apparel) | Provides blunt protection | • Arm
 Plated | plat | Armor (non-utility apparel) | Provides sharp protection | • ArmorRating_Sharp: +0.1<br>• MarketValue: +150
 Quickening | quick | All Apparel | Slightly increases movement speed | • MoveSpeed: +0.05<br>• MarketValue: +150
 Refreshing | refr | All Apparel | Improves rest effectiveness | • RestRateMultiplier: +0.1<br>• MarketValue: +150
-🔥 Savant | svnt | All Weapons (Bullet projectiles) | Enhances research capabilities with combat experience | • ResearchSpeed: +4<br>• MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to add 10 research points to the current project
+🔥 Savant | svnt | All Weapons (Bullet projectiles) | Enhances research capabilities with combat experience | • ResearchSpeed: +4<br>• MarketValue: +8% (multiplier)<br>Special: Hit: 5% chance to add 10 research points to the current project
 Soothing | sooth | All Equipment | Basic mood stability enhancement | • MarketValue: +150
 🔥 Surge | srg | All Weapons (Bullet projectiles) | Specialized anti-mechanoid weaponry | • MarketValue: +8% (multiplier)<br>Special: Deal 10% additional damage against mechanoids
 Tough | - | All Apparel | Increases durability | • MaxHitPoints: +20% (multiplier)<br>• MarketValue: +150
@@ -35,19 +35,20 @@ Stalking | - | Ranged Weapons | Improves hunting stealth | • HuntingStealth: +
 Tearing | tear | Ranged Weapons | Slightly increased damage | • RangedWeapon_DamageMultiplier: +0.1<br>• MarketValue: +8% (multiplier)
 Blocking | blok | All Weapons | Minor damage reduction | • IncomingDamageFactor: -0.08<br>• MarketValue: +8% (multiplier)
 🔥 Poisonous | poison | All Weapons | Toxin resistance with poisoning attacks | • ToxicResistance: +0.1<br>• MarketValue: +8% (multiplier)<br>Special: Hit: increases toxic buildup by 5% of damage
-🔥 Quick Fire | qckfr | All Weapons | Small chance for rapid follow-ups | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to instantly attack again
-🔥 Lifebinder | life | All Weapons | Medical training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Medicine
-🔥 Guiding | guid | All Weapons | Shooting training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Shooting
-🔥 Rending | rend | All Weapons | Melee training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Melee
-🔥 Shaping | shap | All Weapons | Construction training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Construction
-🔥 Delving | delv | All Weapons | Mining training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Mining
-🔥 Wildheart | wild | All Weapons | Animal training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Animals
-🔥 Forging | forg | All Weapons | Crafting training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Crafting
-🔥 Artifex | artif | All Weapons | Artistic training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Artistic
-🔥 Ambassador | ambas | All Weapons | Social training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Social
-🔥 Savoring | savor | All Weapons | Cooking training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Cooking
-🔥 Sprouting | sprt | All Weapons | Plants training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Plants
-🔥 Enlightening | enli | All Weapons | Intellectual training through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to gain 10 exp in Intellectual
+🔥 Quick Fire | qckfr | All Weapons | Small chance for rapid follow-ups | • MarketValue: +8% (multiplier)<br>Special: Hit: 5% chance to instantly attack again
+🔥 Lifebinder | life | All Weapons | Medical training through combat | • MarketValue: +8% (multiplier)<br>Special: Hit: 5% chance to gain 10 exp in Medicine
+🔥 Guiding | guid | All Weapons | Shooting training through combat | • MarketValue: +8% (multiplier)<br>Special: Hit: 5% chance to gain 10 exp in Shooting
+🔥 Rending | rend | All Weapons | Melee training through combat | • MarketValue: +8% (multiplier)<br>Special: Hit: 5% chance to gain 10 exp in Melee
+🔥 Shaping | shap | All Weapons | Construction training through combat | • MarketValue: +8% (multiplier)<br>Special: Hit: 5% chance to gain 10 exp in Construction
+🔥 Delving | delv | All Weapons | Mining training through combat | • MarketValue: +8% (multiplier)<br>Special: Hit: 5% chance to gain 10 exp in Mining
+🔥 Wildheart | wild | All Weapons | Animal training through combat | • MarketValue: +8% (multiplier)<br>Special: Hit: 5% chance to gain 10 exp in Animals
+🔥 Forging | forg | All Weapons | Crafting training through combat | • MarketValue: +8% (multiplier)<br>Special: Hit: 5% chance to gain 10 exp in Crafting
+🔥 Artifex | artif | All Weapons | Artistic training through combat | • MarketValue: +8% (multiplier)<br>Special: Hit: 5% chance to gain 10 exp in Artistic
+🔥 Ambassador | ambas | All Weapons | Social training through combat | • MarketValue: +8% (multiplier)<br>Special: Hit: 5% chance to gain 10 exp in Social
+🔥 Argent | arg | All Weapons (Bullet projectiles) | Silver generation on hit | • MarketValue: +8% (multiplier)<br>Special: Hit: 2.5% chance to generate 1~2 silver
+🔥 Savoring | savor | All Weapons | Cooking training through combat | • MarketValue: +8% (multiplier)<br>Special: Hit: 5% chance to gain 10 exp in Cooking
+🔥 Sprouting | sprt | All Weapons | Plants training through combat | • MarketValue: +8% (multiplier)<br>Special: Hit: 5% chance to gain 10 exp in Plants
+🔥 Enlightening | enli | All Weapons | Intellectual training through combat | • MarketValue: +8% (multiplier)<br>Special: Hit: 5% chance to gain 10 exp in Intellectual
 Featherweight | fthr | All Equipment | Significantly reduces weight | • Mass: -50% (multiplier)<br>• MarketValue: +150
 
 ## Royalty DLC
@@ -61,14 +62,14 @@ Meditating | medi | All Apparel | Enhances meditation focus gain | • Meditatio
 
 Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
 -- | -- | -- | -- | --
-🔥 Toxigen | tox | Ranged Weapons (Bullet projectiles) | Toxic gas deployment capability | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to spawn tox gas
+🔥 Toxigen | tox | Ranged Weapons (Bullet projectiles) | Toxic gas deployment capability | • MarketValue: +8% (multiplier)<br>Special: Hit: 5% chance to spawn tox gas
 
 ## Anomaly DLC
 
 Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
 -- | -- | -- | -- | --
 Tenebrous | tenebr | All Apparel | Minor entity research and suppression enhancement | • ActivitySuppressionRate: +0.025<br>• EntityStudyRate: +0.05<br>• MarketValue: +150
-🔥 Umbra | umbr | All Weapons (Bullet projectiles) | Enhances anomaly research through combat | • MarketValue: +8% (multiplier)<br>Special: Impact: 5% chance to add 2 basic research points to the current Anomaly project
+🔥 Umbra | umbr | All Weapons (Bullet projectiles) | Enhances anomaly research through combat | • MarketValue: +8% (multiplier)<br>Special: Hit: 5% chance to add 2 basic research points to the current Anomaly project
 🔥 Warpbreaker | wrpbrk | All Weapons (Bullet projectiles) | Specialized anti-entity weaponry | • MarketValue: +8% (multiplier)<br>Special: Deal 10% additional damage against anomaly entities
 
 ## Odyssey DLC
