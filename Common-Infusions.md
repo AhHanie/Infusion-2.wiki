@@ -53,7 +53,7 @@
 
 | Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses |
 |---------------|-------------|----------------|----------------|---------------|
-| **Stratos** | strat | All Apparel | Enhanced movement and vacuum protection | • MoveSpeed: +0.25<br>• VacuumResistance: +0.02 |
+| **Stratos** | strat | All Apparel | Enhanced movement and vacuum protection | • MoveSpeed: +0.05<br>• VacuumResistance: +0.02 |
 
 ## Equipment Type Categories
 - **All Apparel**: Any wearable item (clothes, armor, accessories)
