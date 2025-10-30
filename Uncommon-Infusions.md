@@ -77,7 +77,7 @@ Tenebrous | tenebr | All Apparel | Minor entity research and suppression enhance
 Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
 -- | -- | -- | -- | --
 Aqueous | aqua | All Apparel | Minor fishing capability enhancement | • FishingSpeed: +0.02<br>• FishingYield: +0.01<br>• MarketValue: +150
-Stratos | strat | All Apparel | Enhanced movement and vacuum protection | • MoveSpeed: +0.5<br>• VacuumResistance: +0.04<br>• MarketValue: +150
+Stratos | strat | All Apparel | Enhanced movement and vacuum protection | • MoveSpeed: +0.1<br>• VacuumResistance: +0.04<br>• MarketValue: +150
 
 ## Equipment Type Categories
 - **All Apparel**: Any wearable item (clothes, armor, accessories)
