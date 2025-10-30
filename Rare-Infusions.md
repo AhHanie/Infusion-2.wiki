@@ -87,7 +87,7 @@ Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
 -- | -- | -- | -- | --
 Aqueous | aqua | All Apparel | Enhances fishing capabilities | • FishingSpeed: +0.04<br>• FishingYield: +0.02<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
 🔥 Barrage | barg | Ranged Weapons (Bullet projectiles) | Increases burst fire output by 50% | • RangedWeapon_DamageMultiplier: +0.05<br>• MarketValue: +10% (multiplier) + 100<br>Special: Weapon fires 50% more projectiles per burst
-Stratos | strat | All Apparel | Enhanced movement and vacuum protection | • MoveSpeed: +0.75<br>• VacuumResistance: +0.06<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
+Stratos | strat | All Apparel | Enhanced movement and vacuum protection | • MoveSpeed: +0.15<br>• VacuumResistance: +0.06<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
 
 ## Equipment Type Categories
 - **All Apparel**: Any wearable item (clothes, armor, accessories)
