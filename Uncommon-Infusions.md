@@ -50,6 +50,7 @@ Blocking | blok | All Weapons | Minor damage reduction | • IncomingDamageFacto
 🔥 Sprouting | sprt | All Weapons | Plants training through combat | • MarketValue: +8% (multiplier)<br>Special: Hit: 5% chance to gain 10 exp in Plants
 🔥 Enlightening | enli | All Weapons | Intellectual training through combat | • MarketValue: +8% (multiplier)<br>Special: Hit: 5% chance to gain 10 exp in Intellectual
 Featherweight | fthr | All Equipment | Significantly reduces weight | • Mass: -50% (multiplier)<br>• MarketValue: +150
+| 🔥 Allure (Uncommon) | alr | All Apparel | Chance to charm traders and steal goods after a successful trade | None<br>Special: 2% trigger chance; up to 1000 market value stolen; only highest-tier Allure applies |
 
 ## Royalty DLC
 
