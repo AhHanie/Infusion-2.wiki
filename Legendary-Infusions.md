@@ -78,7 +78,7 @@ Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
 Tenebrous | tenebr | All Apparel | Significantly enhances entity research and suppression | • ActivitySuppressionRate: +0.075<br>• EntityStudyRate: +0.1<br>• MarketValue: +1200<br>• MaxHitPoints: +20% (multiplier)
 🔥 Umbra | umbr | All Weapons (Bullet projectiles) | Enhances Anomaly research with chance to generate advanced research points | • MarketValue: +20% (multiplier) + 300<br>Special: Hit: 5% chance to add 2 advanced research points to current Anomaly project
 🔥 Warpbreaker | wrpbrk | All Weapons (Bullet projectiles) | Anti-entity weapon with increased damage against anomaly entities | • MarketValue: +20% (multiplier) + 300<br>Special: Hit: 20% additional damage against anomaly entities
-🔥 Necrosis (Legendary, Anomaly) | necro | All Apparel | On death, the wearer resurrects as a ghoul | None<br>Special: Only one Necrosis trigger can occur per death, even with multiple infused apparels
+🔥 Necrosis | necro | All Apparel | On death, the wearer resurrects as a ghoul | None<br>Special: Only one Necrosis trigger can occur per death, even with multiple infused apparels
 
 ## Odyssey DLC
 
