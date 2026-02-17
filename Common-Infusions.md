@@ -35,7 +35,7 @@
 | 🔥 **Savoring** | savor | All Weapons | Cooking training through combat | • MarketValue: +3% (multiplier)<br>Special: Impact: 2.5% chance to gain 5 exp in Cooking |
 | 🔥 **Sprouting** | sprt | All Weapons | Plants training through combat | • MarketValue: +3% (multiplier)<br>Special: Impact: 2.5% chance to gain 5 exp in Plants |
 | 🔥 **Enlightening** | enli | All Weapons | Intellectual training through combat | • MarketValue: +3% (multiplier)<br>Special: Impact: 2.5% chance to gain 5 exp in Intellectual |
-| 🔥 Allure | alr | All Apparel | Chance to charm traders and steal goods after a successful trade | None<br>Special: 1% trigger chance; up to 500 market value stolen; only highest-tier Allure applies |
+| 🔥 Allure | alr | All Apparel | Chance to charm traders and steal goods after a successful trade | None<br>Special: 1% trigger chance; up to 500 market value stolen; only highest-tier Allure applies
 
 ## Royalty DLC Infusions
 
