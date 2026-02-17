@@ -56,6 +56,8 @@ Weightless | wght | All Apparel | Dramatically reduces weight and equip time | �
 🔥 Animus | anim | All Weapons (Bullet projectiles) | Chance to tame wild animals on hit | • MarketValue: +10% (multiplier) + 100<br>Special: Hit: 5% chance to tame a wild animal
 🔥 Argent | arg | All Weapons (Bullet projectiles) | Generates silver on impact | • MarketValue: +10% (multiplier) + 100<br>Special: Hit: 5% chance to generate 2~4 silver
 🔥 Disarming | disarm | All Weapons (Bullet projectiles) | Chance to disarm enemies | • MarketValue: +10% (multiplier) + 100<br>Special: Hit: 5% chance to disarm pawn's primary weapon
+| 🔥 Allure | alr | All Apparel | Chance to charm traders and steal goods after a successful trade | None<br>Special: 3% trigger chance; up to 1500 market value stolen; only highest-tier Allure applies     
+| 🔥 Ricochet | rico | Ranged Weapons (bullet projectiles) | Bullets can chain to another hostile target | None<br>Special: 20% ricochet chance; -5% per successful bounce; 8-cell search radius
 
 ## Royalty DLC
 
