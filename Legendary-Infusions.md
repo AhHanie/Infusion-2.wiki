@@ -52,7 +52,8 @@ Guardian | guard | All Weapons | Provides substantial armor and damage reduction
 🔥 Animus | anim | All Weapons (Bullet projectiles) | Chance to tame wild animals through combat | • MarketValue: +20% (multiplier) + 300<br>Special: Impact: 10% chance to tame a wild animal
 🔥 Argent | arg | All Weapons (Bullet projectiles) | Generates silver on hits | • MarketValue: +20% (multiplier) + 300<br>Special: Impact: 10% chance to generate 3-5 silver
 🔥 Disarming | disarm | All Weapons (Bullet projectiles) | Chance to disarm enemies | • MarketValue: +20% (multiplier) + 300<br>Special: Impact: 10% chance to disarm target's primary weapon
-
+| 🔥 Allure | alr | All Apparel | Chance to charm traders and steal goods after a successful trade | None<br>Special: 4% trigger chance; up to 2000 market value stolen; only highest-tier Allure applies
+| 🔥 Ricochet | rico | Ranged Weapons (bullet projectiles) | Bullets can chain to another hostile target | None<br>Special: 40% ricochet chance; -5% per successful bounce; 8-cell search radius
 ## Royalty DLC
 
 Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
@@ -77,6 +78,7 @@ Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
 Tenebrous | tenebr | All Apparel | Significantly enhances entity research and suppression | • ActivitySuppressionRate: +0.075<br>• EntityStudyRate: +0.1<br>• MarketValue: +1200<br>• MaxHitPoints: +20% (multiplier)
 🔥 Umbra | umbr | All Weapons (Bullet projectiles) | Enhances Anomaly research with chance to generate advanced research points | • MarketValue: +20% (multiplier) + 300<br>Special: Hit: 5% chance to add 2 advanced research points to current Anomaly project
 🔥 Warpbreaker | wrpbrk | All Weapons (Bullet projectiles) | Anti-entity weapon with increased damage against anomaly entities | • MarketValue: +20% (multiplier) + 300<br>Special: Hit: 20% additional damage against anomaly entities
+🔥 Necrosis (Legendary, Anomaly) | necro | All Apparel | On death, the wearer resurrects as a ghoul | None<br>Special: Only one Necrosis trigger can occur per death, even with multiple infused apparels
 
 ## Odyssey DLC
 
