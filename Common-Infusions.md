@@ -19,6 +19,8 @@
 | **Accurate** | accu | Ranged Weapons | Improves accuracy at all ranges | • AccuracyTouch: +0.05<br>• AccuracyShort: +0.05<br>• AccuracyMedium: +0.05<br>• AccuracyLong: +0.05<br>• MarketValue: +3% (multiplier) |
 | **Fine (Ranged)** | fine | Ranged Weapons | Faster firing rate | • RangedWeapon_Cooldown: -8% (multiplier)<br>• MarketValue: +3% (multiplier) |
 | **Heavier (Ranged)** | hevy | Ranged Weapons | More damage but heavier | • RangedWeapon_DamageMultiplier: +0.06<br>• Mass: +10% (multiplier)<br>• MarketValue: +3% (multiplier) |
+| Surgeon | surg | All Apparel | Improves surgery speed and success chance | • MedicalOperationSpeed: +0.05<br>• MedicalSurgerySuccessChance: +0.10<br>• MarketValue: +50 |
+| Paramedic | medic | All Apparel | Improves tending speed and tend quality | • MedicalTendSpeed: +0.05<br>• MedicalTendQuality: +0.10<br>• MarketValue: +50 |
 | **Silent** | silnt | Ranged Weapons | Improves hunting stealth | • HuntingStealth: +0.2<br>• MarketValue: +3% (multiplier) |
 | 🔥 **Savant** | svnt | Melee & Ranged Weapons | 2.5% chance to add 5 research points on hit | • ResearchSpeed: +2 |
 | 🔥 **Venomspite** | vnom | Melee & Ranged Weapons | Deal 5% additional damage against insects | None |
@@ -35,7 +37,10 @@
 | 🔥 **Savoring** | savor | All Weapons | Cooking training through combat | • MarketValue: +3% (multiplier)<br>Special: Impact: 2.5% chance to gain 5 exp in Cooking |
 | 🔥 **Sprouting** | sprt | All Weapons | Plants training through combat | • MarketValue: +3% (multiplier)<br>Special: Impact: 2.5% chance to gain 5 exp in Plants |
 | 🔥 **Enlightening** | enli | All Weapons | Intellectual training through combat | • MarketValue: +3% (multiplier)<br>Special: Impact: 2.5% chance to gain 5 exp in Intellectual |
-| 🔥 Allure | alr | All Apparel | Chance to charm traders and steal goods after a successful trade | None<br>Special: 1% trigger chance; up to 500 market value stolen; only highest-tier Allure applies
+| 🔥 Allure | alr | All Apparel | Chance to charm traders and steal goods after a successful trade | None<br>Special: 1% trigger chance; up to 500 market value stolen; only highest-tier Allure applies |
+| 🔥 Reprocessing | repro | All Apparel | Crafting complete: 2% chance to refund up to 10% of consumed ingredients | • CarryingCapacity: +5<br>• MarketValue: +50 |
+| 🔥 Reclaiming | recl | All Apparel | Construction complete: 2% chance to refund up to 10% of materials | • ConstructionSpeed: +0.05<br>• MarketValue: +50 |
+| 🔥 Prospecting | pros | All Apparel | Mining bonus loot chance (ores 2%, rocks 0.25%, 1 loot roll) | • MiningSpeed: +0.08<br>• MiningYield: +0.05<br>• MarketValue: +50 |
 
 ## Royalty DLC Infusions
 
