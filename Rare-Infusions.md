@@ -12,7 +12,9 @@ Charged | chrg | Shield Belts only | Movement boost with increased shield capaci
 Circulating | circ | All Apparel | Provides moderate temperature protection | • Insulation_Heat: +12<br>• Insulation_Cold: +12<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
 Cleansing | - | All Apparel | Improves immunity and toxin resistance | • ImmunityGainSpeed: +0.05<br>• ToxicResistance: +0.5<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
 Deflecting | deflct | Armor (non-utility apparel) | Enhanced durability and sharp armor | • MaxHitPoints: +25% (multiplier)<br>• ArmorRating_Sharp: +0.2<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
-Dispersing | disps | Armor (non-utility apparel) | Enhanced durability and blunt armor | • MaxHitPoints: +25% (multiplier)<br>• ArmorRating_Blunt: +0.2<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
+Dispersing | disps | Armor (non-utility apparel) | Enhanced durability and blunt armor | • MaxHitPoints: +25% (multiplier)<br>• ArmorRating_Blunt: +0.2<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier) |
+| Surgeon | surg | All Apparel | Improves surgery speed and success chance | • MedicalOperationSpeed: +0.1<br>• MedicalSurgerySuccessChance: +0.15<br>• MarketValue: +500 |
+| Paramedic | medic | All Apparel | Improves tending speed and tend quality | • MedicalTendSpeed: +0.1<br>• MedicalTendQuality: +0.15<br>• MarketValue: +500 |
 🔥 Aegis | aegis | Armor (non-utility apparel) | Generates energy shield around wearer | • MaxHitPoints: +10% (multiplier)<br>• EnergyShieldRechargeRate: +0.003<br>• EnergyShieldEnergyMax: +2<br>• MarketValue: +500<br>Special: Equip: Generates an energy shield around the target similar to a shieldbelt. Blocks the user from using ranged weapons.
 Interfering | interfere | All Apparel | Reduces psychic sensitivity | • PsychicSensitivity: -0.3<br>• MarketValue: +500<br>• MaxHitPoints: +10% (multiplier)
 Overloaded | ovlod | Shield Belts only | High capacity shield with reduced durability | • EnergyShieldRechargeRate: +10% (multiplier)<br>• EnergyShieldEnergyMax: +50% (multiplier)<br>• MaxHitPoints: -20% (multiplier)
@@ -58,6 +60,9 @@ Weightless | wght | All Apparel | Dramatically reduces weight and equip time | �
 🔥 Disarming | disarm | All Weapons (Bullet projectiles) | Chance to disarm enemies | • MarketValue: +10% (multiplier) + 100<br>Special: Hit: 5% chance to disarm pawn's primary weapon
 | 🔥 Allure | alr | All Apparel | Chance to charm traders and steal goods after a successful trade | None<br>Special: 3% trigger chance; up to 1500 market value stolen; only highest-tier Allure applies     
 | 🔥 Ricochet | rico | Ranged Weapons (bullet projectiles) | Bullets can chain to another hostile target | None<br>Special: 20% ricochet chance; -5% per successful bounce; 8-cell search radius
+| 🔥 Reclaiming | recl | All Apparel | Construction complete: 6% chance to refund up to 20% of materials | • ConstructionSpeed: +0.15<br>• MarketValue: +500 |
+| 🔥 Prospecting | pros | All Apparel | Mining bonus loot chance (ores 6%, rocks 0.75%, 2 loot roll) | • MiningSpeed: +0.2<br>• MiningYield: +0.15<br>• MarketValue: +500 |
+| 🔥 Reprocessing | repro | All Apparel | Crafting complete: 6% chance to refund up to 20% of consumed ingredients | • CarryingCapacity: +15<br>• MarketValue: +500 |
 
 ## Royalty DLC
 
