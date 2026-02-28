@@ -40,7 +40,7 @@
 | 🔥 Allure | alr | All Apparel | Chance to charm traders and steal goods after a successful trade | None<br>Special: 1% trigger chance; up to 500 market value stolen; only highest-tier Allure applies |
 | 🔥 Reprocessing | repro | All Apparel | Crafting complete: 2% chance to refund up to 10% of consumed ingredients | • CarryingCapacity: +5<br>• MarketValue: +50 |
 | 🔥 Reclaiming | recl | All Apparel | Construction complete: 2% chance to refund up to 10% of materials | • ConstructionSpeed: +0.05<br>• MarketValue: +50 |
-| 🔥 Prospecting | pros | All Apparel | Mining bonus loot chance (ores 2%, rocks 0.25%, 1 loot roll) | • MiningSpeed: +0.08<br>• MiningYield: +0.05<br>• MarketValue: +50 |
+| 🔥 Prospecting | pros | All Apparel | Mining bonus loot chance (ores 2%, rocks 0.025%, 1 loot roll) | • MiningSpeed: +0.08<br>• MiningYield: +0.05<br>• MarketValue: +50 |
 
 ## Royalty DLC Infusions
 
