@@ -54,7 +54,7 @@ Blocking | blok | All Weapons | Minor damage reduction | • IncomingDamageFacto
 Featherweight | fthr | All Equipment | Significantly reduces weight | • Mass: -50% (multiplier)<br>• MarketValue: +150
 | 🔥 Allure | alr | All Apparel | Chance to charm traders and steal goods after a successful trade | None<br>Special: 2% trigger chance; up to 1000 market value stolen; only highest-tier Allure applies |
 | 🔥 Reclaiming | recl | All Apparel | Construction complete: 4% chance to refund up to 15% of materials | • ConstructionSpeed: +0.1<br>• MarketValue: +150 |
-| 🔥 Prospecting | pros | All Apparel | Mining bonus loot chance (ores 4%, rocks 0.5%, 1 loot roll) | • MiningSpeed: +0.14<br>• MiningYield: +0.1<br>• MarketValue: +150 |
+| 🔥 Prospecting | pros | All Apparel | Mining bonus loot chance (ores 4%, rocks 0.05%, 1 loot roll) | • MiningSpeed: +0.14<br>• MiningYield: +0.1<br>• MarketValue: +150 |
 | 🔥 Reprocessing | repro | All Apparel | Crafting complete: 4% chance to refund up to 15% of consumed ingredients | • CarryingCapacity: +10<br>• MarketValue: +150 |
 
 ## Royalty DLC
