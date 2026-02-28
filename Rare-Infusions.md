@@ -61,7 +61,7 @@ Weightless | wght | All Apparel | Dramatically reduces weight and equip time | �
 | 🔥 Allure | alr | All Apparel | Chance to charm traders and steal goods after a successful trade | None<br>Special: 3% trigger chance; up to 1500 market value stolen; only highest-tier Allure applies     
 | 🔥 Ricochet | rico | Ranged Weapons (bullet projectiles) | Bullets can chain to another hostile target | None<br>Special: 20% ricochet chance; -5% per successful bounce; 8-cell search radius
 | 🔥 Reclaiming | recl | All Apparel | Construction complete: 6% chance to refund up to 20% of materials | • ConstructionSpeed: +0.15<br>• MarketValue: +500 |
-| 🔥 Prospecting | pros | All Apparel | Mining bonus loot chance (ores 6%, rocks 0.75%, 2 loot roll) | • MiningSpeed: +0.2<br>• MiningYield: +0.15<br>• MarketValue: +500 |
+| 🔥 Prospecting | pros | All Apparel | Mining bonus loot chance (ores 6%, rocks 0.075%, 2 loot roll) | • MiningSpeed: +0.2<br>• MiningYield: +0.15<br>• MarketValue: +500 |
 | 🔥 Reprocessing | repro | All Apparel | Crafting complete: 6% chance to refund up to 20% of consumed ingredients | • CarryingCapacity: +15<br>• MarketValue: +500 |
 
 ## Royalty DLC
