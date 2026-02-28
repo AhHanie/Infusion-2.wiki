@@ -15,6 +15,8 @@ Restless | rest | All Apparel | Accelerates all life functions and movement | �
 Soothing | sooth | All Equipment | Reduces mental break threshold for better mood stability | • MentalBreakThreshold: -0.06<br>• MarketValue: +1200<br>• MaxHitPoints: +20% (multiplier)
 Temptating | tempt | All Apparel | Greatly enhances beauty and social abilities | • PawnBeauty: +1<br>• NegotiationAbility: +0.3<br>• SocialImpact: +0.2<br>• MarketValue: +1200<br>• MaxHitPoints: +20% (multiplier)
 Accelerated | accel | Melee Weapons | Faster attacks with increased damage and dodging | • MeleeWeapon_CooldownMultiplier: -0.2<br>• MeleeWeapon_DamageMultiplier: +0.1<br>• MeleeDodgeChance: +5<br>• MarketValue: +20% (multiplier) + 300
+| Surgeon | surg | All Apparel | Improves surgery speed and success chance | • MedicalOperationSpeed: +0.125<br>• MedicalSurgerySuccessChance: +0.175<br>• MarketValue: +1200 |
+| Paramedic | medic | All Apparel | Improves tending speed and tend quality | • MedicalTendSpeed: +0.125<br>• MedicalTendQuality: +0.175<br>• MarketValue: +1200 |
 🔥 Ambassador | ambas | All Weapons (Bullet projectiles) | Social training through combat | • MarketValue: +20% (multiplier) + 300<br>Special: Hit: 10% chance to gain 20 exp in Social
 🔥 Artifex | artif | All Weapons (Bullet projectiles) | Artistic training through combat | • MarketValue: +20% (multiplier) + 300<br>Special: Hit: 10% chance to gain 20 exp in Artistic
 🔥 Blazing | blaz | Melee Weapons | Heat resistance with flame explosion attacks | • ArmorRating_Heat: +0.3<br>• MarketValue: +20% (multiplier) + 300<br>Special: Attack: 25% chance to cause flame explosion for 40% of damage
@@ -54,6 +56,11 @@ Guardian | guard | All Weapons | Provides substantial armor and damage reduction
 🔥 Disarming | disarm | All Weapons (Bullet projectiles) | Chance to disarm enemies | • MarketValue: +20% (multiplier) + 300<br>Special: Impact: 10% chance to disarm target's primary weapon
 | 🔥 Allure | alr | All Apparel | Chance to charm traders and steal goods after a successful trade | None<br>Special: 4% trigger chance; up to 2000 market value stolen; only highest-tier Allure applies
 | 🔥 Ricochet | rico | Ranged Weapons (bullet projectiles) | Bullets can chain to another hostile target | None<br>Special: 40% ricochet chance; -5% per successful bounce; 8-cell search radius
+| 🔥 Reclaiming | recl | All Apparel | Construction complete: 8% chance to refund up to 25% of materials | • ConstructionSpeed: +0.2<br>• MarketValue: +1200 |
+| 🔥 Prospecting | pros | All Apparel | Mining bonus loot chance (ores 8%, rocks 0.1%, 2 loot roll) | • MiningSpeed: +0.28<br>• MiningYield: +0.2<br>• MarketValue: +1200 |
+| 🔥 Reprocessing | repro | All Apparel | Crafting complete: 8% chance to refund up to 25% of consumed ingredients | • CarryingCapacity: +20<br>• MarketValue: +1200 |
+| 🔥 Unstable | unst | Ranged Weapons (Bullet projectiles) | Shot: 100% chance to randomize fired bullet projectile into a random bullet projectile | MarketValue: +20% (multiplier) and +300 (offset) |
+
 ## Royalty DLC
 
 Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
