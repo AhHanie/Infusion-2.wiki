@@ -17,6 +17,8 @@ Padded | pad | Armor (non-utility apparel) | Provides blunt protection | • Arm
 Plated | plat | Armor (non-utility apparel) | Provides sharp protection | • ArmorRating_Sharp: +0.1<br>• MarketValue: +150
 Quickening | quick | All Apparel | Slightly increases movement speed | • MoveSpeed: +0.05<br>• MarketValue: +150
 Refreshing | refr | All Apparel | Improves rest effectiveness | • RestRateMultiplier: +0.1<br>• MarketValue: +150
+| Surgeon | surg | All Apparel | Improves surgery speed and success chance | • MedicalOperationSpeed: +0.075<br>• MedicalSurgerySuccessChance: +0.125<br>• MarketValue: +150 |
+| Paramedic | medic | All Apparel | Improves tending speed and tend quality | • MedicalTendSpeed: +0.075<br>• MedicalTendQuality: +0.125<br>• MarketValue: +150 |
 🔥 Savant | svnt | All Weapons (Bullet projectiles) | Enhances research capabilities with combat experience | • ResearchSpeed: +4<br>• MarketValue: +8% (multiplier)<br>Special: Hit: 5% chance to add 10 research points to the current project
 Soothing | sooth | All Equipment | Basic mood stability enhancement | • MarketValue: +150
 🔥 Surge | srg | All Weapons (Bullet projectiles) | Specialized anti-mechanoid weaponry | • MarketValue: +8% (multiplier)<br>Special: Deal 10% additional damage against mechanoids
@@ -50,7 +52,10 @@ Blocking | blok | All Weapons | Minor damage reduction | • IncomingDamageFacto
 🔥 Sprouting | sprt | All Weapons | Plants training through combat | • MarketValue: +8% (multiplier)<br>Special: Hit: 5% chance to gain 10 exp in Plants
 🔥 Enlightening | enli | All Weapons | Intellectual training through combat | • MarketValue: +8% (multiplier)<br>Special: Hit: 5% chance to gain 10 exp in Intellectual
 Featherweight | fthr | All Equipment | Significantly reduces weight | • Mass: -50% (multiplier)<br>• MarketValue: +150
-| 🔥 Allure | alr | All Apparel | Chance to charm traders and steal goods after a successful trade | None<br>Special: 2% trigger chance; up to 1000 market value stolen; only highest-tier Allure applies
+| 🔥 Allure | alr | All Apparel | Chance to charm traders and steal goods after a successful trade | None<br>Special: 2% trigger chance; up to 1000 market value stolen; only highest-tier Allure applies |
+| 🔥 Reclaiming | recl | All Apparel | Construction complete: 4% chance to refund up to 15% of materials | • ConstructionSpeed: +0.1<br>• MarketValue: +150 |
+| 🔥 Prospecting | pros | All Apparel | Mining bonus loot chance (ores 4%, rocks 0.5%, 1 loot roll) | • MiningSpeed: +0.14<br>• MiningYield: +0.1<br>• MarketValue: +150 |
+| 🔥 Reprocessing | repro | All Apparel | Crafting complete: 4% chance to refund up to 15% of consumed ingredients | • CarryingCapacity: +10<br>• MarketValue: +150 |
 
 ## Royalty DLC
 
