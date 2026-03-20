@@ -76,6 +76,8 @@ Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
 Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
 -- | -- | -- | -- | --
 🔥 Toxigen | tox | Ranged Weapons (Bullet projectiles) | Creates toxic gas clouds on impact | • MarketValue: +20% (multiplier) + 300<br>Special: Hit: 15% chance to spawn tox gas
+Uplink | up | All Apparel | Greatly increases mechanitor bandwidth | MechBandwidth: +2<br> MarketValue: +1200<br> MaxHitPoints: +20% (multiplier)                                                                   
+Assembler | asm | All Apparel | Massively improves mech gestation and repair work | MechFormingSpeed: +0.125<br> MechRepairSpeed: +0.125<br> MarketValue: +1200<br> MaxHitPoints: +20% (multiplier)
 
 ## Anomaly DLC
 
