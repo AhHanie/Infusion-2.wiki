@@ -87,6 +87,8 @@ Tenebrous | tenebr | All Apparel | Enhances entity research and suppression | �
 Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
 -- | -- | -- | -- | --
 🔥 Toxigen | tox | Ranged Weapons (Bullet projectiles) | Spawns toxic gas clouds on impact | • MarketValue: +10% (multiplier) + 100<br>Special: Hit: 10% chance to spawn tox gas (150 amount)
+Uplink | up | All Apparel | Increases mechanitor bandwidth | MechBandwidth: +1<br> MarketValue: +500<br> MaxHitPoints: +10% (multiplier)                                                                             
+Assembler | asm | All Apparel | Strongly improves mech gestation and repair work | MechFormingSpeed: +0.1<br> MechRepairSpeed: +0.1<br> MarketValue: +500<br> MaxHitPoints: +10% (multiplier)
 
 ## Odyssey DLC
 
