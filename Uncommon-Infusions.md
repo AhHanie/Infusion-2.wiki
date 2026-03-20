@@ -69,6 +69,7 @@ Meditating | medi | All Apparel | Enhances meditation focus gain | • Meditatio
 Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses
 -- | -- | -- | -- | --
 🔥 Toxigen | tox | Ranged Weapons (Bullet projectiles) | Toxic gas deployment capability | • MarketValue: +8% (multiplier)<br>Special: Hit: 5% chance to spawn tox gas
+| Assembler | asm | All Apparel | Improves mech gestation and repair work | MechFormingSpeed: +0.075<br> MechRepairSpeed: +0.075<br> MarketValue: +150
 
 ## Anomaly DLC
 
