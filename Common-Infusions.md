@@ -47,6 +47,7 @@
 | Infusion Name | Short Label | Equipment Type | Primary Effect | Stat Bonuses |
 |---------------|-------------|----------------|----------------|---------------|
 | 🔥 **Crownslayer** | crwn | Melee & Ranged Weapons | Deal 5% additional damage against the Empire | None |
+| **Assembler** | asm | All Apparel | Improves mech gestation and repair work | MechFormingSpeed: +0.05<br> MechRepairSpeed: +0.05<br> MarketValue: +50
 
 ## Anomaly DLC Infusions
 
